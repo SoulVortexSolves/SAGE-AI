@@ -1,0 +1,40 @@
+{
+  "anthropic_api_key": "YOUR_API_KEY_HERE",
+  "voice": {
+    "tts_voice": "en-US-AndrewNeural",
+    "stt_model_size": "base",
+    "speech_rate": 1.0,
+    "volume": 1.0
+  },
+  "wake_word": {
+    "enabled": false,
+    "phrase": "hey sage"
+  },
+  "face_recognition": {
+    "enabled": false,
+    "tolerance": 0.6,
+    "user_name": ""
+  },
+  "email": {
+    "enabled": false,
+    "credentials_file": "credentials.json",
+    "token_file": "token.pickle"
+  },
+  "calendar": {
+    "enabled": false,
+    "credentials_file": "credentials.json",
+    "token_file": "token.pickle",
+    "check_interval_minutes": 30
+  },
+  "ui": {
+    "theme_color": "#00FFFF",
+    "window_width": 1200,
+    "window_height": 750
+  },
+  "general": {
+    "user_name": "sir",
+    "user_city": "",
+    "log_errors": true,
+    "auto_restart_on_crash": false
+  }
+}
