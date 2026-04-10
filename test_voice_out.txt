@@ -1,0 +1,11 @@
+SAPI5: Importing win32com.client... OK
+Dispatch: OK
+Voices available: 2
+  Voice 0: Microsoft David Desktop - English (United States)
+  Voice 1: Microsoft Zira Desktop - English (United States)
+Voice configured
+Speaking: Hello from SAPI5 text-to-speech test
+Speak called async, waiting 3 seconds...
+WaitUntilDone result: False
+SUCCESS: SAPI5 test complete
+DONE

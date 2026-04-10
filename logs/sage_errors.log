@@ -1,0 +1,77 @@
+2026-04-09 17:48:09,892 [sage.memory] INFO: Database tables initialized
+2026-04-09 17:48:09,894 [sage.memory] INFO: Memory initialized — database: C:\Users\soulv\Desktop\SAGE 2.0\memory\sage_memory.db
+2026-04-09 17:48:09,989 [sage.web_search] INFO: WebSearch initialized — available: True
+2026-04-09 17:48:11,061 [sage.pc_control] WARNING: Volume API not available: 'AudioDevice' object has no attribute 'Activate'
+2026-04-09 17:48:11,061 [sage.pc_control] INFO: PCControl initialized
+2026-04-09 17:48:12,013 [sage.music] INFO: Loaded 0 playlists
+2026-04-09 17:48:12,375 [sage.music] INFO: Pygame mixer initialized for music
+2026-04-09 17:48:12,376 [sage.music] INFO: MusicPlayer initialized
+2026-04-09 17:48:13,814 [sage.email_control] WARNING: Full OAuth flow needed. Run authenticate_gmail.py to set up.
+2026-04-09 17:48:13,814 [sage.email_control] INFO: EmailControl initialized — available: False
+2026-04-09 17:48:14,290 [sage.calendar_control] WARNING: Full OAuth flow needed. Run authenticate_gmail.py to set up.
+2026-04-09 17:48:14,290 [sage.calendar_control] INFO: CalendarControl initialized — available: False
+2026-04-09 17:48:16,707 [sage.brain] INFO: Anthropic Claude: AVAILABLE
+2026-04-09 17:48:18,224 [sage.brain] INFO: Groq: AVAILABLE
+2026-04-09 17:48:19,077 [sage.brain] INFO: Google Gemini: AVAILABLE
+2026-04-09 17:48:19,077 [sage.brain] INFO: Brain initialized — Active providers: Claude, Groq, Gemini
+2026-04-09 17:48:19,421 [sage.voice_input] INFO: Found microphone: Microsoft Sound Mapper - Input
+2026-04-09 17:48:19,421 [sage.voice_input] INFO: VoiceInput initialized — model: base, device: cpu
+2026-04-09 17:48:20,455 [sage.voice_output] INFO: edge-tts: Available (neural voices)
+2026-04-09 17:48:20,456 [sage.voice_output] INFO: VoiceOutput initialized — method: edge-tts, rate: 0
+2026-04-09 17:48:22,219 [sage.camera_vision] INFO: CameraVision initialized — available: True
+2026-04-09 17:48:22,227 [sage.screen_reader] INFO: ScreenReader initialized — available: True
+2026-04-09 17:48:22,239 [sage.face_recognition] WARNING: face_recognition library not available — skipping face login
+2026-04-09 17:48:23,568 [sage.face_recognition] INFO: FaceRecognition initialized — available: False, camera: True, registered: 0 faces
+2026-04-09 17:48:25,010 [sage.ui] INFO: SAGE UI initialized
+2026-04-09 17:48:25,011 [sage.main] INFO: Startup briefing: Good afternoon, sir.
+It's Thursday, April 09, 2026.
+2026-04-09 17:48:25,012 [sage.main] INFO: Starting SAGE UI...
+2026-04-09 17:48:25,012 [sage.ui] INFO: Starting SAGE UI main loop
+2026-04-09 17:48:25,168 [sage.voice_input] INFO: Listening stopped
+2026-04-09 17:48:25,169 [sage.voice_output] INFO: Speaking: Good afternoon, sir. It's Thursday, April 09, 2026....
+2026-04-09 17:50:17,623 [sage.memory] INFO: Database tables initialized
+2026-04-09 17:50:17,625 [sage.memory] INFO: Memory initialized — database: C:\Users\soulv\Desktop\SAGE 2.0\memory\sage_memory.db
+2026-04-09 17:50:17,737 [sage.web_search] INFO: WebSearch initialized — available: True
+2026-04-09 17:50:18,775 [sage.pc_control] WARNING: Volume API not available: 'AudioDevice' object has no attribute 'Activate'
+2026-04-09 17:50:18,775 [sage.pc_control] INFO: PCControl initialized
+2026-04-09 17:50:19,666 [sage.music] INFO: Loaded 0 playlists
+2026-04-09 17:50:19,750 [sage.music] INFO: Pygame mixer initialized for music
+2026-04-09 17:50:19,750 [sage.music] INFO: MusicPlayer initialized
+2026-04-09 17:50:21,116 [sage.email_control] WARNING: Full OAuth flow needed. Run authenticate_gmail.py to set up.
+2026-04-09 17:50:21,116 [sage.email_control] INFO: EmailControl initialized — available: False
+2026-04-09 17:50:21,591 [sage.calendar_control] WARNING: Full OAuth flow needed. Run authenticate_gmail.py to set up.
+2026-04-09 17:50:21,591 [sage.calendar_control] INFO: CalendarControl initialized — available: False
+2026-04-09 17:50:23,951 [sage.brain] INFO: Anthropic Claude: AVAILABLE
+2026-04-09 17:50:25,500 [sage.brain] INFO: Groq: AVAILABLE
+2026-04-09 17:50:26,344 [sage.brain] INFO: Google Gemini: AVAILABLE
+2026-04-09 17:50:26,344 [sage.brain] INFO: Brain initialized — Active providers: Claude, Groq, Gemini
+2026-04-09 17:50:26,668 [sage.voice_input] INFO: Found microphone: Microsoft Sound Mapper - Input
+2026-04-09 17:50:26,668 [sage.voice_input] INFO: VoiceInput initialized — model: base, device: cpu
+2026-04-09 17:50:27,704 [sage.voice_output] INFO: edge-tts: Available (neural voices)
+2026-04-09 17:50:27,705 [sage.voice_output] INFO: VoiceOutput initialized — method: edge-tts, rate: 0
+2026-04-09 17:50:29,445 [sage.camera_vision] INFO: CameraVision initialized — available: True
+2026-04-09 17:50:29,448 [sage.screen_reader] INFO: ScreenReader initialized — available: True
+2026-04-09 17:50:29,453 [sage.face_recognition] WARNING: face_recognition library not available — skipping face login
+2026-04-09 17:50:30,710 [sage.face_recognition] INFO: FaceRecognition initialized — available: False, camera: True, registered: 0 faces
+2026-04-09 17:50:32,145 [sage.ui] INFO: SAGE UI initialized
+2026-04-09 17:50:32,146 [sage.main] INFO: Startup briefing: Good afternoon, sir.
+It's Thursday, April 09, 2026.
+2026-04-09 17:50:32,147 [sage.main] INFO: Starting SAGE UI...
+2026-04-09 17:50:32,147 [sage.ui] INFO: Starting SAGE UI main loop
+2026-04-09 17:50:32,287 [sage.voice_input] INFO: Listening stopped
+2026-04-09 17:50:32,288 [sage.voice_output] INFO: Speaking: Good afternoon, sir. It's Thursday, April 09, 2026....
+2026-04-09 22:33:38,283 [sage.voice_input] INFO: Listening stopped
+2026-04-09 22:33:38,283 [sage.voice_input] INFO: VoiceInput cleanup complete
+2026-04-09 22:33:38,283 [sage.voice_output] INFO: Speech stopped and queue cleared
+2026-04-09 22:33:38,284 [sage.voice_output] INFO: VoiceOutput cleanup complete
+2026-04-09 22:33:38,284 [sage.music] INFO: Music stopped
+2026-04-09 22:33:38,284 [sage.music] INFO: MusicPlayer cleanup complete
+2026-04-09 22:33:38,284 [sage.calendar_control] INFO: Calendar alert checker stopped
+2026-04-09 22:33:38,284 [sage.calendar_control] INFO: CalendarControl cleanup complete
+2026-04-09 22:33:38,289 [sage.memory] INFO: Memory cleanup complete
+2026-04-09 22:33:38,289 [sage.brain] INFO: Brain cleanup complete
+2026-04-09 22:33:38,289 [sage.face_recognition] INFO: FaceRecognition cleanup complete
+2026-04-09 22:33:38,303 [sage.camera_vision] INFO: CameraVision cleanup complete
+2026-04-09 22:33:38,303 [sage.screen_reader] INFO: ScreenReader cleanup complete
+2026-04-09 22:33:38,304 [sage.main] INFO: Config saved
+2026-04-09 22:33:38,305 [sage.main] INFO: SAGE shut down complete

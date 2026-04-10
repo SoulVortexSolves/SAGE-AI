@@ -1,0 +1,12 @@
+sage.voice_output INFO SAPI5: 2 voice(s) available
+sage.voice_output INFO   Voice 0: Microsoft David Desktop - English (United States) (lang: 409)
+sage.voice_output INFO   Voice 1: Microsoft Zira Desktop - English (United States) (lang: 409)
+sage.voice_output INFO VoiceOutput initialized — method: SAPI5, rate: 0
+sage.voice_output INFO Speaking: Hello sir, this is SAGE speaking using Windows text-to-speech....
+sage.voice_output INFO Speech stopped and queue cleared
+sage.voice_output INFO VoiceOutput cleanup complete
+sage.voice_output INFO edge-tts: Available (neural voices)
+sage.voice_output INFO VoiceOutput initialized — method: edge-tts, rate: 0
+sage.voice_output INFO Speaking: Hello sir, this is SAGE speaking using Windows text-to-speech....
+sage.voice_output INFO Speech stopped and queue cleared
+sage.voice_output INFO VoiceOutput cleanup complete
